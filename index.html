@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nearby Services Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h1>📍 Find Nearby Places</h1>
+  <p>Scan QR → Allow Location → Choose Service</p>
+
+  <button onclick="findPlace('hospital')">🏥 Hospital</button>
+  <button onclick="findPlace('market')">🛒 Market</button>
+  <button onclick="findPlace('shopping mall')">🏬 Shopping Center</button>
+  <button onclick="findPlace('grocery store')">🥦 Grocery</button>
+  <button onclick="findPlace('pet shop')">🐶 Pet Shop</button>
+
+  <p id="status"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
